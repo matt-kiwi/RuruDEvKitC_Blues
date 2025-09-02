@@ -1,0 +1,16 @@
+# Ignore build files
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Ignore IDE-specific files
+.vscode/
+.idea/
+
+# Ignore compiled binaries
+*.bin
+*.elf
+*.hex
+
+# Mac
+.DS_Store
